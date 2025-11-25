@@ -1,0 +1,176 @@
+/* Paleta de colores */
+:root {
+    --dark-bg: #2B2E33;
+    --text-color: #f0f0f0;
+    --accent-color: #CFAB8D; /* Rojo, ajustado de la imagen para que sea legible */
+    --light-bg: #C1856D;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--dark-bg);
+}
+
+/* --- Header --- */
+.header-bg-dark {
+    background-color: var(--dark-bg);
+}
+
+.logo-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 2rem;
+    color: var(--text-color);
+    letter-spacing: 5px;
+}
+
+/* --- Sección de Hero --- */
+.hero-bg-dark {
+    background-color: var(--dark-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-main-title {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--text-color);
+    letter-spacing: -2px;
+}
+
+.hero-description {
+    color: var(--text-color);
+    margin-top: 1rem;
+}
+
+.explore-btn {
+    background-color: transparent;
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    border-radius: 0;
+    padding: 0.75rem 2.5rem;
+    font-weight: bold;
+}
+
+.explore-btn:hover {
+    background-color: var(--text-color);
+    color: var(--dark-bg);
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #666;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: var(--text-color);
+}
+
+/* --- Banners intermedios --- */
+.banner-item {
+    background-color: #3B3F45;
+    padding: 2rem;
+    width: 250px;
+    margin: 10px;
+}
+
+.banner-item i {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.banner-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+}
+
+/* --- Sección de Productos Populares --- */
+.section-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--dark-bg);
+}
+
+.product-card {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 0;
+}
+
+.product-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+}
+
+.product-title {
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.product-price {
+    color: var(--text-color);
+    font-size: 1.25rem;
+}
+
+.add-to-cart-btn {
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    border-radius: 0;
+    padding: 0.5rem 2rem;
+    font-weight: bold;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #C1856D;
+}
+
+.nav-arrow {
+    font-size: 1.5rem;
+    color: var(--dark-bg);
+    text-decoration: none;
+}
+
+.nav-arrow:hover {
+    color: var(--accent-color);
+}
+
+/* --- Sección de Galería / Mosaico --- */
+.gallery-bg-dark {
+    background-color: var(--dark-bg);
+}
+
+.card-title {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+.card-subtitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-top: -5px;
+}
+
+.card-text {
+    font-size: 0.8rem;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+.card img {
+    border-radius: 10px;
+}
